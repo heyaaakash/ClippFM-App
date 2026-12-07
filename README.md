@@ -1,3 +1,5 @@
+> **ClippyFM has moved.** The source code, current downloads, and issue tracker are maintained at [heyaaakash/ClippyFM](https://github.com/heyaaakash/ClippyFM). This repository remains available for its historical files.
+
 # ✨ ClippyFM — Your macOS Clipboard, Reimagined
 v1.3 now available!
 
